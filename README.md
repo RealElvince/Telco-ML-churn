@@ -27,3 +27,9 @@ The data set includes information about:
 ## One-Hot Encoding
 * We select the multi-category columns—`MultipleLines`, `InternetService`, `OnlineSecurity`, `OnlineBackup`, `DeviceProtection`, `TechSupport`, `StreamingTV`, `StreamingMovies`, `Contract`, and `PaymentMethod`—that have more than 2 categories.
 * We apply One-Hot Encoding using `pd.get_dummies()` with `drop_first=True` to convert them into numerical dummy variables while avoiding multicollinearity.
+
+
+## Data Cleaning
+* We convert the `TotalCharges` column to a numeric data type using `pd.to_numeric()` with `errors="coerce"` so non-numeric values become `NaN`.
+* We drop the `customerID` identifier column since it does not contribute to predictive modeling.
+* We select all boolean columns and convert `True`/`False` values into `1` and `0` integers using `.astype(int)`.
