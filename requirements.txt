@@ -16,3 +16,4 @@ matplotlib
 statsmodels
 lightgbm
 xgboost
+optuna
