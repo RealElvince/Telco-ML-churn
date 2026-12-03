@@ -33,3 +33,14 @@ The data set includes information about:
 * We convert the `TotalCharges` column to a numeric data type using `pd.to_numeric()` with `errors="coerce"` so non-numeric values become `NaN`.
 * We drop the `customerID` identifier column since it does not contribute to predictive modeling.
 * We select all boolean columns and convert `True`/`False` values into `1` and `0` integers using `.astype(int)`.
+
+
+## Correlation Matrix of Features with Churn
+Negative (lower value → less likely to churn):
+* tenure (-0.35) → Customers who stay longer are less likely to churn.
+* Contract_Two year (-0.30) → Customers on long-term contracts churn much less.
+* Contract_One year (-0.18) → Same trend but weaker than two-year contracts.
+
+Positive (higher value → more likely to churn):
+* InternetService_Fiber optic (+0.31) → Fiber optic users churn more in this dataset.
+* PaymentMethod_Electronic check (+0.30) → Customers paying electronically via check churn more.
