@@ -1,6 +1,6 @@
 ## About The Datasest
 
-* "Predict behavior to retain customers. You can analyze all relevant customer data and develop focused customer retention programs." [IBM Sample Data Sets]
+* Predict behavior to retain customers. You can analyze all relevant customer data and develop focused customer retention programs.
 
 ## Content
 
@@ -8,8 +8,13 @@ Each row represents a customer, each column contains customer's attributes descr
 
 The data set includes information about:
 
-* Customers who left within the last month – the column is called Churn
-* Services that each customer has signed up for – phone, multiple lines, internet, online security, online backup, device protection, tech support, and streaming TV and movies
-* Customer account information – how long they've been a customer, contract, payment method, paperless billing, monthly charges, and total charges
-* Demographic info about customers – gender, age range, and if they have partners and dependents
-```[cite: 1]
+* Customers who left within the last month – the column is called Churn.
+* Services that each customer has signed up for – phone, multiple lines, internet, online .security, online backup, device protection, tech support, and streaming TV and movies.
+* Customer account information – how long they've been a customer, contract, payment method, paperless billing, monthly charges, and total charges.
+* Demographic info about customers – gender, age range, and if they have partners and dependents.
+
+
+## Exploratory Data Analysis
+* based on the .describe (and exploration) we can see that most categorical variables have between 2, 3, or 4 categories.
+* So for those that only have 2 (binary) let's just replace by 0 and 1.
+* For those that have 3 or 4 we can do One-Hot encoding.
