@@ -23,3 +23,7 @@ The data set includes information about:
 ## Binary Encoding
 * We select the binary categorical columns—`gender`, `Partner`, `Dependents`, `PhoneService`, `PaperlessBilling`, and `Churn`—for encoding.
 * We map `Yes` and `Male` values to `1`, and `No` and `Female` values to `0` so models can process them numerically.
+
+## One-Hot Encoding
+* We select the multi-category columns—`MultipleLines`, `InternetService`, `OnlineSecurity`, `OnlineBackup`, `DeviceProtection`, `TechSupport`, `StreamingTV`, `StreamingMovies`, `Contract`, and `PaymentMethod`—that have more than 2 categories.
+* We apply One-Hot Encoding using `pd.get_dummies()` with `drop_first=True` to convert them into numerical dummy variables while avoiding multicollinearity.
