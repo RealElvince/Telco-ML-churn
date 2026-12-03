@@ -1,0 +1,22 @@
+artifact_path: file:c:/Users/elvin/Desktop/Projects/telco_churn/notebooks/mlruns/1/models/m-1283fcdda8e04cd6a8d775b0597ad3cf/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.15.2
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.4.1
+mlflow_version: 3.18.0
+model_id: m-1283fcdda8e04cd6a8d775b0597ad3cf
+model_size_bytes: 580227
+model_uuid: m-1283fcdda8e04cd6a8d775b0597ad3cf
+prompts: null
+run_id: 54827a3fe814465a9dc9e43e05322edc
+utc_time_created: '2026-12-03 15:10:56.043511'
