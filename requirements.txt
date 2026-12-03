@@ -9,4 +9,3 @@ python-dotenv
 joblib
 great-expectations
 pytest
-EOF
