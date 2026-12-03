@@ -18,3 +18,8 @@ The data set includes information about:
 * based on the .describe (and exploration) we can see that most categorical variables have between 2, 3, or 4 categories.
 * So for those that only have 2 (binary) let's just replace by 0 and 1.
 * For those that have 3 or 4 we can do One-Hot encoding.
+
+
+## Binary Encoding
+* We select the binary categorical columns—`gender`, `Partner`, `Dependents`, `PhoneService`, `PaperlessBilling`, and `Churn`—for encoding.
+* We map `Yes` and `Male` values to `1`, and `No` and `Female` values to `0` so models can process them numerically.
